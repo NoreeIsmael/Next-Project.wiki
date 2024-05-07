@@ -49,7 +49,7 @@ CREATE TABLE Answers (
     AnswerID INT PRIMARY KEY,
     QuestionID INT,
     AnswerText NVARCHAR(MAX),
-    Rating INT, -- You can adjust the data type according to your rating scale
+    Rating INT, -- Scale from 1-5
     FOREIGN KEY (QuestionID) REFERENCES Questions(QuestionID)
 );
 
