@@ -1,5 +1,3 @@
-Welcome to the Next-Project wiki!
-
 # Use case
 ![image1](https://github.com/Alex-School0-0x/Next-Project/assets/24715174/c34b292c-cf21-4c57-ab4b-580b10a71a92)
 
