@@ -1,3 +1,24 @@
+# Mermaid
+```mermaid
+gantt
+    title Waterfall Model Phases
+
+    section Planning
+    Requirements Analysis     :a1, 2024-05-01, 7d
+    System Design             :a2, after a1, 7d
+
+    section Implementation
+    Coding                    :b1, after a2, 14d
+
+    section Testing
+    System Testing            :c1, after b1, 7d
+
+    section Maintenance
+    Deployment                :d1, after c1, 7d
+    Maintenance               :d2, after d1, 30d
+
+```
+
 # Use case
 ![image1](https://github.com/Alex-School0-0x/Next-Project/assets/24715174/c34b292c-cf21-4c57-ab4b-580b10a71a92)
 
