@@ -1,7 +1,7 @@
 # Mermaid
 ```mermaid
 gantt
-    title Waterfall Model Phases
+    title Next-Project
 
     section Planning
     Requirements Analysis     :a1, 2024-04-30, 4w
