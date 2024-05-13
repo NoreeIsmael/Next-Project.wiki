@@ -4,17 +4,17 @@ gantt
     title Waterfall Model Phases
 
     section Planning
-    Requirements Analysis     :a1, 2024-05-01, 7d
-    System Design             :a2, after a1, 7d
+    Requirements Analysis     :a1, 2024-04-30, 4w
+    System Design             :a2, after a1, 3w
 
     section Implementation
-    Coding                    :b1, after a2, 14d
+    Coding                    :b1, after a2, 4M
 
     section Testing
-    System Testing            :c1, after b1, 7d
+    System Testing            :c1, after b1, 14d
 
     section Maintenance
-    Deployment                :d1, after c1, 7d
+    Deployment                :d1, after c1, 14d
     Maintenance               :d2, after d1, 30d
 
 ```
