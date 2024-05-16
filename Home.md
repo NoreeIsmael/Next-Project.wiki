@@ -98,3 +98,27 @@ CREATE TABLE TeacherAnswers (
 ![Mockup V2 drawio](https://github.com/Alex-School0-0x/Next-Project/assets/24715174/6317425d-e6f4-4445-99ba-96608b78e465)
 
 ![image2](https://github.com/Alex-School0-0x/Next-Project/assets/24715174/dfcd248e-67a2-4319-b191-033523db8f73)
+
+# Kravspecifikation
+
+De vigtigste
+
+Web App (GUI)
+
+Visualisere data
+
+Tilpasseligt spørgeskema.
+
+Adgang for admin, Instruktør og elev.
+
+Opbevaring af data på en server.
+
+Ekstra ting
+
+Data historik af tidligere svar
+
+Versionshistorik af gamle spørgsmål.
+
+Meddelelser eller Notifications til Instruktører eller Elever når de har svaret.
+
+Text to speech
