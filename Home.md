@@ -99,26 +99,30 @@ CREATE TABLE TeacherAnswers (
 
 ![image2](https://github.com/Alex-School0-0x/Next-Project/assets/24715174/dfcd248e-67a2-4319-b191-033523db8f73)
 
+# Teknologier
+- Angular 2 som Frontend
+- ASP.NET WEB API som Backend.
+
 # Kravspecifikation
 
 ## De vigtigste
 
-Web App (GUI)
+- Web App (GUI)
 
-Visualisere data
+- Visualisere data
 
-Tilpasseligt spørgeskema.
+- Tilpasseligt spørgeskema.
 
-Adgang for admin, Instruktør og elev.
+- Adgang for admin, Instruktør og elev.
 
-Opbevaring af data på en server.
+- Opbevaring af data på en server.
 
 ## Ekstra ting
 
-Data historik af tidligere svar
+- Data historik af tidligere svar
 
-Versionshistorik af gamle spørgsmål.
+- Versionshistorik af gamle spørgsmål.
 
-Meddelelser eller Notifications til Instruktører eller Elever når de har svaret.
+- Meddelelser eller Notifications til Instruktører eller Elever når de har svaret.
 
-Text to speech
+- Text to speech
