@@ -21,7 +21,7 @@ gantt
 
 # Use case
 
-![image](https://github.com/Alex-School0-0x/Next-Project/assets/24715174/25905a9c-3956-473d-bf52-0a84c30dd25a)
+![image](https://github.com/Alex-School0-0x/Next-Project/assets/24715174/2f9d2cf0-27c2-4970-9325-d9e2bdddebd0)
 
 
 # SQL og ER Diagram
