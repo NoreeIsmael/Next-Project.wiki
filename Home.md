@@ -26,39 +26,48 @@ gantt
 
 # SQL og ER Diagram
 ## ER Diagram
-![Er Diagram](https://github.com/Alex-School0-0x/Next-Project/assets/24715174/641597ce-d86e-4fd8-868b-15a38bfcc3b7)
+![Untitled](https://github.com/Alex-School0-0x/Next-Project/assets/24715174/1b761494-8086-480d-b7a5-24db74a4ffa0)
+
 
 ## SQL
 ```SQL
 CREATE TABLE Students (
     StudentID INT PRIMARY KEY,
-    Email NVARCHAR(100),
-    Password NVARCHAR(50)
+    Email NVARCHAR(100) NOT NULL,
+    Password NVARCHAR(255) NOT NULL,
+    Name NVARCHAR(100),
+    DateCreated DATETIME DEFAULT GETDATE(),
+    LastLogin DATETIME
 );
 
 CREATE TABLE Teachers (
     TeacherID INT PRIMARY KEY,
-    Email NVARCHAR(100),
-    Password NVARCHAR(50)
+    Email NVARCHAR(100) NOT NULL,
+    Password NVARCHAR(255) NOT NULL,
+    Name NVARCHAR(100),
+    DateCreated DATETIME DEFAULT GETDATE(),
+    LastLogin DATETIME
 );
 
 CREATE TABLE Admin (
     AdminID INT PRIMARY KEY,
-    Email NVARCHAR(100),
-    Password NVARCHAR(50)
+    Email NVARCHAR(100) NOT NULL,
+    Password NVARCHAR(255) NOT NULL,
+    Name NVARCHAR(100),
+    DateCreated DATETIME DEFAULT GETDATE(),
+    LastLogin DATETIME
 );
 
 CREATE TABLE Questions (
     QuestionID INT PRIMARY KEY,
-    QuestionText NVARCHAR(MAX)
+    QuestionText NVARCHAR(MAX) NOT NULL
 );
 
 CREATE TABLE QuestionLists (
     ListID INT PRIMARY KEY,
-    ListName NVARCHAR(100)
+    ListName NVARCHAR(100) NOT NULL
 );
 
--- many-to-many
 CREATE TABLE QuestionListMapping (
     ListID INT,
     QuestionID INT,
@@ -66,11 +75,19 @@ CREATE TABLE QuestionListMapping (
     FOREIGN KEY (ListID) REFERENCES QuestionLists(ListID),
     FOREIGN KEY (QuestionID) REFERENCES Questions(QuestionID)
 );
+
+CREATE TABLE RatingLabels (
+    LabelID INT PRIMARY KEY,
+    QuestionID INT,
+    Rating INT CHECK (Rating BETWEEN 1 AND 5),
+    LabelText NVARCHAR(MAX) NOT NULL,
+    FOREIGN KEY (QuestionID) REFERENCES Questions(QuestionID),
+    UNIQUE (QuestionID, Rating)
+);
+
 CREATE TABLE Answers (
     AnswerID INT PRIMARY KEY,
     QuestionID INT,
-    AnswerText NVARCHAR(MAX),
-    Rating INT, -- Scale from 1-5
     FOREIGN KEY (QuestionID) REFERENCES Questions(QuestionID)
 );
 
@@ -79,15 +96,20 @@ CREATE TABLE StudentAnswers (
     StudentID INT,
     QuestionID INT,
     AnswerID INT,
+    Rating INT CHECK (Rating BETWEEN 1 AND 5),
+    AnswerDate DATETIME DEFAULT GETDATE(),
     FOREIGN KEY (StudentID) REFERENCES Students(StudentID),
     FOREIGN KEY (QuestionID) REFERENCES Questions(QuestionID),
     FOREIGN KEY (AnswerID) REFERENCES Answers(AnswerID)
 );
+
 CREATE TABLE TeacherAnswers (
     TeacherAnswerID INT PRIMARY KEY,
     TeacherID INT,
     QuestionID INT,
     AnswerID INT,
+    Rating INT CHECK (Rating BETWEEN 1 AND 5),
+    AnswerDate DATETIME DEFAULT GETDATE(),
     FOREIGN KEY (TeacherID) REFERENCES Teachers(TeacherID),
     FOREIGN KEY (QuestionID) REFERENCES Questions(QuestionID),
     FOREIGN KEY (AnswerID) REFERENCES Answers(AnswerID)
