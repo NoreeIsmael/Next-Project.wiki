@@ -123,7 +123,7 @@ CREATE TABLE TeacherAnswers (
 
 # Teknologier
 - Angular 2 som Frontend
-- ASP.NET WEB API som Backend.
+- Fast Api som backend
 
 # Kravspecifikation
 
