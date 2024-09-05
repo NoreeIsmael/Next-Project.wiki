@@ -1,3 +1,6 @@
+# Bugs
+When navagating between components like in login page and other, it will sometime not regonize that rolls have changed or data. Make it reset
+
 # How the Frontend Works
 ## Logout or reset
 A **local storage** token and mock data(If used) lays there so if you need to logout but can't due to a bug, remove that token
@@ -24,9 +27,10 @@ This setup ensures users see the right content based on their role.
 
 ![image](https://github.com/user-attachments/assets/2b89e207-9c0b-402a-a32a-96a352b8c4c3)
 
-## Admin Dashboard Temlate manager:
+## Admin Dashboard Template manager:
 
 ![image](https://github.com/user-attachments/assets/3d1fb893-e5d8-496b-876f-3795cac4467d)
 ![image](https://github.com/user-attachments/assets/1ec8b6e2-483d-4688-8f09-277992ad349d)
 
-
+## Admin Dashboard
+![image](https://github.com/user-attachments/assets/33315b95-ded1-4072-bd86-fba57fa458ac)
