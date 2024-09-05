@@ -1,8 +1,13 @@
+# Should Rewrite
+Seperate the questionnaireComponent so it has a manager or top part that holds navagting and a component which loads the questions, so it can have way more types if the interface gets extended.
+
 # Bugs
 When navagating between components like in login page and other, it will sometime not regonize that rolls have changed or data. Make it reset
 
 # How the Frontend Works
-## Logout or reset
+## Authentication
+A JWT token is currently used as Authentication.
+### Logout or reset
 A **local storage** token and mock data(If used) lays there so if you need to logout but can't due to a bug, remove that token
 
 ## Mock Data and Real Data
