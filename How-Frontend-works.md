@@ -18,3 +18,15 @@ Teachers can now only look at
 
 Questionnaire: Both Students and Teachers go to the questionnaire page, where they can answer their given questionnaire.
 This setup ensures users see the right content based on their role.
+
+# Images
+## Teacher Dashboard:
+
+![image](https://github.com/user-attachments/assets/2b89e207-9c0b-402a-a32a-96a352b8c4c3)
+
+## Admin Dashboard Temlate manager:
+
+![image](https://github.com/user-attachments/assets/3d1fb893-e5d8-496b-876f-3795cac4467d)
+![image](https://github.com/user-attachments/assets/1ec8b6e2-483d-4688-8f09-277992ad349d)
+
+
