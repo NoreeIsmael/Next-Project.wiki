@@ -29,7 +29,7 @@ gantt
 ![Untitled](https://github.com/Alex-School0-0x/Next-Project/assets/24715174/1b761494-8086-480d-b7a5-24db74a4ffa0)
 
 
-## SQL
+## Mulig SQL
 ```SQL
 CREATE TABLE Students (
     StudentID INT PRIMARY KEY,
