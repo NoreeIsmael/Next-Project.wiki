@@ -1,9 +1,3 @@
-# Should Rewrite
-Seperate the questionnaireComponent so it has a manager or top part that holds navagting and a component which loads the questions, so it can have way more types if the interface gets extended.
-
-# Bugs
-When navagating between components like in login page and other, it will sometime not regonize that rolls have changed or data. Make it reset
-
 # How the Frontend Works
 ## Authentication
 A JWT token is currently used as Authentication.
@@ -11,7 +5,7 @@ A JWT token is currently used as Authentication.
 A **local storage** token and mock data(If used) lays there so if you need to logout but can't due to a bug, remove that token
 
 ## Mock Data and Real Data
-The app uses services for both authentication and data. These services can switch between mock and real data easily. You can choose to use either version depending on your needs, and the app will work the same way.
+In Angular environment, there is a true/false option to say if the services needed are mock or real.
 
 ## Navigation
 The app starts at the login page. After logging in, users are taken to either the dashboard or the questionnaire page.
@@ -22,7 +16,7 @@ Admin Dashboard:
 Admins in their current form can only create and edit templates and their questions and options inside of it and can assign both students and teachers to a questionare with a specfic template.
 
 Teachers Dashboard:
-Teachers can now only look at
+Teachers can now only look at questionnaire's they are apart of.
 
 Questionnaire: Both Students and Teachers go to the questionnaire page, where they can answer their given questionnaire.
 This setup ensures users see the right content based on their role.
