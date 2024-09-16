@@ -1,6 +1,10 @@
 ## Graf Design Ideas
 [grafic design ex.pdf](https://github.com/Alex-School0-0x/Next-Project/files/15429624/grafic.design.ex.pdf)
 
+## Server Architechture
+* Setup 1: They get the app and install it internaly
+* Setup 2: We setup the app and connect to a data server they have
+
 ## Show the answer
 ### v1
 ![ShowAnswer](https://github.com/user-attachments/assets/c53a491a-37de-45a4-b49a-2303a24194c8)
@@ -10,7 +14,3 @@
 ![image](https://github.com/user-attachments/assets/2af20895-0d02-4105-80d0-ef8c3bad52ef)
 
 ![image](https://github.com/user-attachments/assets/0740f05e-0ab9-4435-b205-71984e3ca423)
-
-## Server Architechture
-* Setup 1: They get the app and install it internaly
-* Setup 2: We setup the app and connect to a data server they have
