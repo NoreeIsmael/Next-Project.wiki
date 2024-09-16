@@ -5,7 +5,7 @@ A JWT token is currently used as Authentication.
 A **local storage** token and mock data(If used) lays there so if you need to logout but can't due to a bug, remove that token
 
 ## Mock Data and Real Data
-In Angular environment, there is a true/false option to say if the services needed are mock or real.
+In Angular environment, there is a true/false option to say if the services needed are mock or real. It lays in environment in angular folder
 
 ## Navigation
 The app starts at the login page. After logging in, users are taken to either the dashboard or the questionnaire page.
