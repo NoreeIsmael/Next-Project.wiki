@@ -1,3 +1,15 @@
+## Ting, der skal ændres
+
+- **Visning af resultater:**  
+  Lærere og elever kan nu se resultaterne, og der anvendes kun én side for aktive spørgeskemaer for begge grupper. Fx kan man implementere faner(tabs) til at vise manglende, færdiggjorte og mere specifikke oplysninger ved søgning.
+
+- **Caching af svar:**  
+  Muliggør caching af spørgeskemasvar, så svarene bevares, hvis man forlader hjemmesiden.
+
+- **Detaljerede spørgsmål:**  
+  Vis mere detaljerede spørgsmål på resultatsiden.
+
+
 ## Graf Design Ideas
 [grafic design ex.pdf](https://github.com/Alex-School0-0x/Next-Project/files/15429624/grafic.design.ex.pdf)
 
